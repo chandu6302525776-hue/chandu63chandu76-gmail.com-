@@ -1,0 +1,6 @@
+{
+  "name": "K. Somasekhar Temple Builder - Stone Temple Construction & Carving",
+  "description": "Master temple builder in Kuppam with 20 years of experience in stone temple construction, granite carving, Yali pillars, Mandapams, and heritage restoration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

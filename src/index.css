@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: #1a1e24;
+    background-color: #faf7f2;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom Temple Color Utilities */
+.bg-maroon-900 { background-color: #3e0713; }
+.bg-maroon-800 { background-color: #580c1f; }
+.bg-maroon-700 { background-color: #720e29; }
+.text-maroon-900 { color: #3e0713; }
+.text-maroon-800 { color: #580c1f; }
+.text-maroon-700 { color: #720e29; }
+.border-maroon-800 { border-color: #580c1f; }
+
+.bg-gold-500 { background-color: #d4af37; }
+.bg-gold-600 { background-color: #b8860b; }
+.text-gold-500 { color: #d4af37; }
+.text-gold-600 { color: #b8860b; }
+.border-gold-500 { border-color: #d4af37; }
+
+.bg-temple-blue-950 { background-color: #070d1e; }
+.bg-temple-blue-900 { background-color: #0b132b; }
+.bg-temple-blue-800 { background-color: #1c2541; }
+.text-temple-blue-900 { color: #0b132b; }
+.border-temple-blue-800 { border-color: #1c2541; }
+
+/* Subtle gold foil / carved stone border */
+.temple-border {
+  border: 1px solid rgba(212, 175, 55, 0.28);
+}
+
+.temple-border-hover:hover {
+  border-color: rgba(212, 175, 55, 0.65);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #faf7f2;
+}
+::-webkit-scrollbar-thumb {
+  background: #b8860b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #580c1f;
+}
